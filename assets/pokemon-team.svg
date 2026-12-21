@@ -1,19 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="220" viewBox="0 0 960 220">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#172554"/></linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-  </defs>
-  <rect x="1" y="1" width="958" height="218" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
-  <path d="M24 56H936" stroke="url(#line)" stroke-width="2" opacity=".75"/>
-  <text x="34" y="37" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">UTKARSH'S POKÉMON TEAM</text>
-  <text x="925" y="37" fill="#94a3b8" text-anchor="end" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">TRAINER PROFILE / 001</text>
-  <g text-anchor="middle" font-family="Arial,sans-serif" fill="#cbd5e1" font-size="12" font-weight="700" letter-spacing="1">
-    <image x="64" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif"/>
-    <image x="208" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif"/>
-    <image x="352" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/9.gif"/>
-    <image x="496" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/3.gif"/>
-    <image x="640" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif"/>
-    <image x="784" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif"/>
-    <text x="120" y="198">PIKACHU</text><text x="264" y="198">CHARIZARD</text><text x="408" y="198">BLASTOISE</text><text x="552" y="198">VENUSAUR</text><text x="696" y="198">GENGAR</text><text x="840" y="198">DRAGONITE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#08152f"/><stop offset="1" stop-color="#17436b"/></linearGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#53a84b"/><stop offset="1" stop-color="#254b32"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff4b8"/><stop offset="1" stop-color="#f6b94c"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="298" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="300" fill="url(#sky)"/>
+ <circle cx="820" cy="72" r="31" fill="url(#sun)" opacity=".95"/>
+ <g fill="#dcecff" opacity=".9"><circle cx="75" cy="52" r="1.8"/><circle cx="220" cy="83" r="1.5"/><circle cx="430" cy="43" r="1.7"/><circle cx="620" cy="77" r="1.4"/><circle cx="930" cy="112" r="1.5"/></g>
+ <g fill="#19365e"><path d="M0 183 110 96 210 175 335 83 470 180 605 104 730 180 850 95 1000 182V245H0Z"/><path d="M0 208 150 145 280 210 430 137 590 215 760 145 910 210 1000 175V255H0Z" fill="#214b65"/></g>
+ <g fill="#75b6d1" opacity=".8">
+  <path d="M120 74h82q13-20 32 0h30q15 0 15 13H108q0-13 12-13Z"/>
+  <path d="M470 102h66q12-17 27 0h26q12 0 12 11H458q0-11 12-11Z"/>
+ </g>
+ <g id="scenery">
+  <g transform="translate(35 135)"><rect x="23" y="45" width="13" height="53" fill="#74452f"/><circle cx="29" cy="31" r="31" fill="#286b4d"/><circle cx="10" cy="43" r="20" fill="#347d52"/><circle cx="48" cy="42" r="21" fill="#3c8956"/></g>
+  <g transform="translate(900 138)"><rect x="24" y="45" width="13" height="53" fill="#74452f"/><circle cx="29" cy="31" r="31" fill="#286b4d"/><circle cx="10" cy="43" r="20" fill="#347d52"/><circle cx="48" cy="42" r="21" fill="#3c8956"/></g>
+ </g>
+ <path d="M0 224 Q200 214 390 225T780 222T1000 220V300H0Z" fill="url(#ground)"/>
+ <path d="M0 241H1000" stroke="#b6e879" stroke-width="4"/>
+ <g fill="#e7d38c"><path d="M0 266h1000v34H0z" opacity=".12"/><path d="M40 252h18v7H40zm160 0h18v7h-18zm160 0h18v7h-18zm160 0h18v7h-18zm160 0h18v7h-18zm160 0h18v7h-18z"/></g>
+ <g fill="#ffe16a"><path d="m125 224 6-17 6 17zm310 0 6-17 6 17zm500 0 6-17 6 17z"/></g>
+ <!-- team characters: compact, pixel-inspired original vector mascots -->
+ <g transform="translate(110 0)">
+  <g>
+   <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur=".48s" repeatCount="indefinite"/>
+   <path d="M18 205 4 177 15 151 39 143 59 157 60 190 48 211Z" fill="#ffd83d" stroke="#a66c20" stroke-width="3"/>
+   <path d="m18 158-10-21 19 8m25 9 16-20-2 28" fill="#ffd83d" stroke="#a66c20" stroke-width="3"/>
+   <circle cx="29" cy="170" r="4" fill="#24344a"/><circle cx="49" cy="170" r="4" fill="#24344a"/><path d="M31 185q8 7 16 0" fill="none" stroke="#9b4b26" stroke-width="3"/>
+   <path d="m58 188 20-10-4 18-17 8" fill="#f3c23a" stroke="#a66c20" stroke-width="3"/>
   </g>
+ </g>
+ <g transform="translate(245 0)">
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur=".55s" repeatCount="indefinite"/>
+   <path d="M12 207 8 179 25 157 55 151 77 169 68 204 45 214Z" fill="#f4772e" stroke="#963f22" stroke-width="3"/>
+   <path d="M20 164 3 136 35 154m28 7 22-26 1 37" fill="#f4772e" stroke="#963f22" stroke-width="3"/>
+   <path d="M68 202q20 10 27-8" fill="none" stroke="#f4a22d" stroke-width="7"/>
+   <path d="M88 194q12-14 1-24 20 10 8 26" fill="#ffcf39"/>
+   <circle cx="38" cy="173" r="4" fill="#172b42"/><circle cx="57" cy="173" r="4" fill="#172b42"/>
+  </g>
+ </g>
+ <g transform="translate(390 0)">
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur=".5s" repeatCount="indefinite"/>
+   <path d="M8 202 15 167 42 153 70 166 82 201 64 214 24 214Z" fill="#4e9bd0" stroke="#24577d" stroke-width="3"/>
+   <path d="M18 166 8 144 32 157m37 4 17-23 2 33" fill="#4e9bd0" stroke="#24577d" stroke-width="3"/>
+   <path d="M24 157 25 139 38 139 43 159m19-1 2-19 13 1 2 25" fill="#8da6b6" stroke="#435a6a" stroke-width="3"/>
+   <circle cx="35" cy="178" r="4" fill="#172b42"/><circle cx="58" cy="178" r="4" fill="#172b42"/>
+  </g>
+ </g>
+ <g transform="translate(535 0)">
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur=".52s" repeatCount="indefinite"/>
+   <path d="M10 207 12 174 34 153 67 157 83 184 72 211 30 215Z" fill="#3c9b79" stroke="#205f50" stroke-width="3"/>
+   <path d="M25 161 14 133 37 151m27 4 20-27 4 36" fill="#3c9b79" stroke="#205f50" stroke-width="3"/>
+   <path d="M28 157q13-36 28-27 17 10 20 30" fill="#e65c65" stroke="#8b394d" stroke-width="3"/>
+   <circle cx="37" cy="180" r="4" fill="#172b42"/><circle cx="61" cy="180" r="4" fill="#172b42"/>
+  </g>
+ </g>
+ <g transform="translate(685 0)">
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur=".46s" repeatCount="indefinite"/>
+   <path d="M9 203 14 168 35 151 64 157 82 184 68 211 27 214Z" fill="#7652a6" stroke="#3e2c69" stroke-width="3"/>
+   <path d="m18 164-8-19 23 9m35 1 19-21-1 31" fill="#7652a6" stroke="#3e2c69" stroke-width="3"/>
+   <path d="M28 178q8-12 16 0m5 0q8-12 16 0" stroke="#f6d75b" stroke-width="5" fill="none"/>
+   <path d="M30 190q16 13 32 0" stroke="#f6d75b" stroke-width="3" fill="none"/>
+  </g>
+ </g>
+ <g transform="translate(830 0)">
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur=".54s" repeatCount="indefinite"/>
+   <path d="M8 204 16 168 42 151 70 161 82 197 61 214 22 214Z" fill="#e99b43" stroke="#95612d" stroke-width="3"/>
+   <path d="m20 163-4-24 19 19m29 1 12-26 9 33" fill="#e99b43" stroke="#95612d" stroke-width="3"/>
+   <path d="M66 192q28-4 26-27 20 25-5 39" fill="#48a7b0" stroke="#286d78" stroke-width="3"/>
+   <circle cx="37" cy="177" r="4" fill="#172b42"/><circle cx="58" cy="177" r="4" fill="#172b42"/>
+  </g>
+ </g>
+ <rect x="1" y="1" width="998" height="298" rx="18" fill="none" stroke="#42617e" stroke-width="2"/>
+ <text x="28" y="34" fill="#eff6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">UTKARSH'S POKÉMON TEAM</text>
+ <text x="970" y="34" fill="#b7c8e2" text-anchor="end" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">TRAINER PROFILE / 001</text>
+</g>
 </svg>
