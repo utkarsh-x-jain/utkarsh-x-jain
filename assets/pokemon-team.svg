@@ -43,12 +43,12 @@
   </g>
   <!-- Recognizable animated sprites from the PokeAPI community sprite collection -->
   <g id="pokemon-squad">
-    <g transform="translate(105 178)"><image x="0" y="0" width="112" height="112" preserveAspectRatio="xMidYMax meet" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif"/></g>
-    <g transform="translate(275 170)"><image x="0" y="0" width="116" height="120" preserveAspectRatio="xMidYMax meet" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif"/></g>
-    <g transform="translate(455 175)"><image x="0" y="0" width="120" height="115" preserveAspectRatio="xMidYMax meet" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/9.gif"/></g>
-    <g transform="translate(645 174)"><image x="0" y="0" width="122" height="116" preserveAspectRatio="xMidYMax meet" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/3.gif"/></g>
-    <g transform="translate(830 175)"><image x="0" y="0" width="112" height="115" preserveAspectRatio="xMidYMax meet" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif"/></g>
-    <g transform="translate(1000 170)"><image x="0" y="0" width="120" height="120" preserveAspectRatio="xMidYMax meet" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif"/></g>
+    <g transform="translate(105 178)"><image x="0" y="0" width="112" height="112" preserveAspectRatio="xMidYMax meet" href="./pokemon-sprites/25.gif"/></g>
+    <g transform="translate(275 170)"><image x="0" y="0" width="116" height="120" preserveAspectRatio="xMidYMax meet" href="./pokemon-sprites/6.gif"/></g>
+    <g transform="translate(455 175)"><image x="0" y="0" width="120" height="115" preserveAspectRatio="xMidYMax meet" href="./pokemon-sprites/9.gif"/></g>
+    <g transform="translate(645 174)"><image x="0" y="0" width="122" height="116" preserveAspectRatio="xMidYMax meet" href="./pokemon-sprites/3.gif"/></g>
+    <g transform="translate(830 175)"><image x="0" y="0" width="112" height="115" preserveAspectRatio="xMidYMax meet" href="./pokemon-sprites/94.gif"/></g>
+    <g transform="translate(1000 170)"><image x="0" y="0" width="120" height="120" preserveAspectRatio="xMidYMax meet" href="./pokemon-sprites/149.gif"/></g>
   </g>
   <!-- foreground dashes move to create a running / scrolling-world illusion -->
   <g fill="#f8e1a2"><rect x="0" y="330" width="44" height="8"/><rect x="150" y="330" width="44" height="8"/><rect x="300" y="330" width="44" height="8"/><rect x="450" y="330" width="44" height="8"/><rect x="600" y="330" width="44" height="8"/><rect x="750" y="330" width="44" height="8"/><rect x="900" y="330" width="44" height="8"/><rect x="1050" y="330" width="44" height="8"/><rect x="1200" y="330" width="44" height="8"/>
