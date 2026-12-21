@@ -126,12 +126,6 @@ CS & AI student building useful software across **AI integrations, APIs, and ful
 
 <div align="center">
 
-<img src="./assets/pokemon-team.svg" width="100%" alt="Animated Pokémon team running together through a pixel-art landscape" />
-
-</div>
-
-<div align="center">
-
 <img src="./github-metrics.svg" width="100%" alt="GitHub contribution calendar, coding languages and activity metrics" />
 
 </div>
