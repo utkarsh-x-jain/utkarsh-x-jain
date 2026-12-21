@@ -126,6 +126,12 @@ CS & AI student building useful software across **AI integrations, APIs, and ful
 
 <div align="center">
 
+<img src="./assets/pokemon-team.svg" width="100%" alt="Utkarsh's animated Pokémon team" />
+
+</div>
+
+<div align="center">
+
 <table align="center">
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="88" height="88" alt="Pikachu" /><br/><sub><strong>PIKACHU</strong></sub></td>
