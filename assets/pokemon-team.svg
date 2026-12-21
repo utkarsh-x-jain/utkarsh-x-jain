@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="220" viewBox="0 0 960 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="218" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <path d="M24 56H936" stroke="url(#line)" stroke-width="2" opacity=".75"/>
+  <text x="34" y="37" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">UTKARSH'S POKÉMON TEAM</text>
+  <text x="925" y="37" fill="#94a3b8" text-anchor="end" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">TRAINER PROFILE / 001</text>
+  <g text-anchor="middle" font-family="Arial,sans-serif" fill="#cbd5e1" font-size="12" font-weight="700" letter-spacing="1">
+    <image x="64" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif"/>
+    <image x="208" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif"/>
+    <image x="352" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/9.gif"/>
+    <image x="496" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/3.gif"/>
+    <image x="640" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif"/>
+    <image x="784" y="66" width="112" height="112" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif"/>
+    <text x="120" y="198">PIKACHU</text><text x="264" y="198">CHARIZARD</text><text x="408" y="198">BLASTOISE</text><text x="552" y="198">VENUSAUR</text><text x="696" y="198">GENGAR</text><text x="840" y="198">DRAGONITE</text>
+  </g>
+</svg>
