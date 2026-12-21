@@ -126,22 +126,7 @@ CS & AI student building useful software across **AI integrations, APIs, and ful
 
 <div align="center">
 
-<img src="./assets/pokemon-team.svg" width="100%" alt="Utkarsh's animated Pokémon team" />
-
-</div>
-
-<div align="center">
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="88" height="88" alt="Pikachu" /><br/><sub><strong>PIKACHU</strong></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif" width="88" height="88" alt="Charizard" /><br/><sub><strong>CHARIZARD</strong></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/9.gif" width="88" height="88" alt="Blastoise" /><br/><sub><strong>BLASTOISE</strong></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/3.gif" width="88" height="88" alt="Venusaur" /><br/><sub><strong>VENUSAUR</strong></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" width="88" height="88" alt="Gengar" /><br/><sub><strong>GENGAR</strong></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif" width="88" height="88" alt="Dragonite" /><br/><sub><strong>DRAGONITE</strong></sub></td>
-  </tr>
-</table>
+<img src="./assets/pokemon-team.svg" width="100%" alt="Animated Pokémon team running together through a pixel-art landscape" />
 
 </div>
 
